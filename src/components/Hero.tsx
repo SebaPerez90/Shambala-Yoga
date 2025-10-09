@@ -11,7 +11,7 @@ const Hero = () => {
                 alt='Práctica de yoga en Shambala'
                 fill
                 priority
-                className='object-cover z-0'
+                className='opacity-80 object-cover z-0'
             />
             {/* Capa de blur progresivo usando imagen duplicada con máscara */}
             <Image
@@ -19,7 +19,7 @@ const Hero = () => {
                 alt='' aria-hidden
                 fill
                 priority
-                className='absolute inset-0 object-cover z-[1] pointer-events-none blur-md scale-105 [mask-image:linear-gradient(to_top,rgba(0,0,0,0.85)_0%,rgba(0,0,0,0.5)_15%,rgba(0,0,0,0)_70%)]'
+                className='opacity-100 absolute inset-0 object-cover z-[1] pointer-events-none blur-md scale-105 [mask-image:linear-gradient(to_top,rgba(0,0,0,0.85)_0%,rgba(0,0,0,0.5)_15%,rgba(0,0,0,0)_70%)]'
             />
 
             {/* Capa de degradado para mejorar legibilidad y el contraste con el navbar */}
